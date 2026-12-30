@@ -1,203 +1,190 @@
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
 
-html {
-    scroll-behavior: smooth;
-}
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
 
-body {
-    font-family: Arial, sans-serif;
-    background: #101D32;
-    color: #FFFFFF;
-    line-height: 1.7;
-}
+:root {
+  --background: #07111f;
+    --surface: #101f32;
+      --surface-light: #15263d;
+        --cyan: #38c9e4;
+          --white: #f5f8fc;
+            --muted: #a9b8ca;
+            }
 
-header {
-    background: #16263D;
-    padding: 20px;
-}
+            * {
+              margin: 0;
+                padding: 0;
+                  box-sizing: border-box;
+                    scroll-behavior: smooth;
+                    }
 
-nav {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 15px;
-}
+                    body {
+                      font-family: 'Inter', Arial, sans-serif;
+                        background: var(--background);
+                          color: var(--white);
+                            line-height: 1.7;
+                            }
 
-.logo {
-    color: #38C9E4;
-    font-size: 28px;
-    font-weight: bold;
-}
+                            a {
+                              text-decoration: none;
+                                color: inherit;
+                                }
 
-.nav-links {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 15px;
-    list-style: none;
-}
+                                .header {
+                                  width: 100%;
+                                    background: rgba(7, 17, 31, 0.95);
+                                      border-bottom: 1px solid rgba(56, 201, 228, 0.15);
+                                        position: sticky;
+                                          top: 0;
+                                            z-index: 100;
+                                            }
 
-a {
-    color: #FFFFFF;
-    text-decoration: none;
-}
+                                            .navbar {
+                                              max-width: 1150px;
+                                                margin: auto;
+                                                  padding: 18px 30px;
+                                                    display: flex;
+                                                      align-items: center;
+                                                        justify-content: space-between;
+                                                        }
 
-.nav-links a:hover {
-    color: #38C9E4;
-}
+                                                        .logo {
+                                                          font-size: 30px;
+                                                            font-weight: 800;
+                                                              color: var(--white);
+                                                              }
 
-.hero {
-    padding: 90px 20px;
-    text-align: center;
-}
+                                                              .logo span {
+                                                                color: var(--cyan);
+                                                                }
 
-.welcome {
-    color: #38C9E4;
-    letter-spacing: 2px;
-}
+                                                                .nav-links {
+                                                                  display: flex;
+                                                                    align-items: center;
+                                                                      gap: 25px;
+                                                                        list-style: none;
+                                                                        }
 
-.hero h1 {
-    font-size: 42px;
-    margin: 15px 0;
-}
+                                                                        .nav-links a {
+                                                                          color: var(--muted);
+                                                                            font-size: 13px;
+                                                                              font-weight: 600;
+                                                                                transition: 0.3s;
+                                                                                }
 
-h2 {
-    color: #38C9E4;
-    margin-bottom: 20px;
-}
+                                                                                .nav-links a:hover {
+                                                                                  color: var(--cyan);
+                                                                                  }
 
-.intro {
-    max-width: 650px;
-    margin: 20px auto;
-    color: #CBD5E1;
-}
+                                                                                  .hero {
+                                                                                    max-width: 1150px;
+                                                                                      min-height: 620px;
+                                                                                        margin: auto;
+                                                                                          padding: 90px 30px;
+                                                                                            display: flex;
+                                                                                              align-items: center;
+                                                                                                justify-content: space-between;
+                                                                                                  gap: 60px;
+                                                                                                    background:
+                                                                                                        radial-gradient(circle at 85% 40%, rgba(56, 201, 228, 0.13), transparent 35%);
+                                                                                                        }
 
-.buttons {
-    margin-top: 30px;
-}
+                                                                                                        .hero-content {
+                                                                                                          flex: 1;
+                                                                                                          }
 
-.btn {
-    display: inline-block;
-    background: #38C9E4;
-    color: #101D32;
-    padding: 12px 20px;
-    border-radius: 6px;
-    margin: 5px;
-    font-weight: bold;
-}
+                                                                                                          .eyebrow,
+                                                                                                          .section-label {
+                                                                                                            color: var(--cyan);
+                                                                                                              font-size: 12px;
+                                                                                                                font-weight: 700;
+                                                                                                                  letter-spacing: 3px;
+                                                                                                                    margin-bottom: 15px;
+                                                                                                                    }
 
-.secondary {
-    background: transparent;
-    color: #38C9E4;
-    border: 1px solid #38C9E4;
-}
+                                                                                                                    .hero h1 {
+                                                                                                                      font-size: clamp(35px, 5vw, 58px);
+                                                                                                                        line-height: 1.2;
+                                                                                                                          font-weight: 800;
+                                                                                                                            margin-bottom: 15px;
+                                                                                                                            }
 
-section:not(.hero) {
-    padding: 55px 25px;
-    max-width: 1000px;
-    margin: auto;
-}
+                                                                                                                            .hero h1 span {
+                                                                                                                              color: var(--cyan);
+                                                                                                                              }
 
-.skills-list {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 12px;
-}
+                                                                                                                              .hero h2 {
+                                                                                                                                color: var(--muted);
+                                                                                                                                  font-size: 21px;
+                                                                                                                                    margin-bottom: 22px;
+                                                                                                                                    }
 
-.skills-list span {
-    background: #203650;
-    border: 1px solid #38C9E4;
-    padding: 10px 15px;
-    border-radius: 6px;
-}
+                                                                                                                                    .hero-description {
+                                                                                                                                      max-width: 550px;
+                                                                                                                                        color: var(--muted);
+                                                                                                                                          font-size: 15px;
+                                                                                                                                          }
 
-.project-card {
-    background: #1A2B43;
-    padding: 25px;
-    border-radius: 10px;
-}
+                                                                                                                                          .hero-buttons {
+                                                                                                                                            display: flex;
+                                                                                                                                              flex-wrap: wrap;
+                                                                                                                                                gap: 15px;
+                                                                                                                                                  margin-top: 30px;
+                                                                                                                                                  }
 
-.project-card h3 {
-    color: #38C9E4;
-    margin-bottom: 15px;
-}
+                                                                                                                                                  .btn {
+                                                                                                                                                    display: inline-block;
+                                                                                                                                                      padding: 12px 23px;
+                                                                                                                                                        border-radius: 7px;
+                                                                                                                                                          font-size: 13px;
+                                                                                                                                                            font-weight: 700;
+                                                                                                                                                              transition: 0.3s;
+                                                                                                                                                              }
 
-.tech {
-    margin-top: 15px;
-    color: #A9C8D8;
-}
+                                                                                                                                                              .primary-btn {
+                                                                                                                                                                background: var(--cyan);
+                                                                                                                                                                  color: #07111f;
+                                                                                                                                                                  }
 
-footer {
-    text-align: center;
-    padding: 25px;
-    background: #16263D;
-    color: #CBD5E1;
-}
+                                                                                                                                                                  .primary-btn:hover {
+                                                                                                                                                                    background: #80e5f5;
+                                                                                                                                                                      transform: translateY(-3px);
+                                                                                                                                                                      }
 
-@media (max-width: 600px) {
-    .hero h1 {
-        font-size: 32px;
-    }
+                                                                                                                                                                      .secondary-btn {
+                                                                                                                                                                        border: 1px solid var(--cyan);
+                                                                                                                                                                          color: var(--cyan);
+                                                                                                                                                                          }
 
-    nav {
-        flex-direction: column;
-    }
+                                                                                                                                                                          .secondary-btn:hover {
+                                                                                                                                                                            background: rgba(56, 201, 228, 0.1);
+                                                                                                                                                                            }
 
-    .nav-links {
-        justify-content: center;
-    }
-}
+                                                                                                                                                                            .hero-image {
+                                                                                                                                                                              position: relative;
+                                                                                                                                                                                width: 310px;
+                                                                                                                                                                                  height: 370px;
+                                                                                                                                                                                    flex-shrink: 0;
+                                                                                                                                                                                    }
 
+                                                                                                                                                                                    .image-frame {
+                                                                                                                                                                                      position: relative;
+                                                                                                                                                                                        z-index: 2;
+                                                                                                                                                                                          width: 100%;
+                                                                                                                                                                                            height: 100%;
+                                                                                                                                                                                              border: 3px solid var(--cyan);
+                                                                                                                                                                                                border-radius: 18px;
+                                                                                                                                                                                                  overflow: hidden;
+                                                                                                                                                                                                    box-shadow: 0 0 35px rgba(56, 201, 228, 0.2);
+                                                                                                                                                                                                    }
 
-.nav-links a.active {
-    color: #38C9E4;
-    border-bottom: 2px solid #38C9E4;
-    padding-bottom: 5px;
-}
+                                                                                                                                                                                                    .image-frame img {
+                                                                                                                                                                                                      width: 100%;
+                                                                                                                                                                                                        height: 100%;
+                                                                                                                                                                                                          object-fit: cover;
+                                                                                                                                                                                                          }
 
-.btn:hover {
-    opacity: 0.8;
-    transform: translateY(-2px);
-    transition: 0.3s;
-}
-
-.project-card {
-    transition: transform 0.3s;
-}
-
-.project-card:hover {
-    transform: translateY(-4px);
-}
-
-
-.project-features {
-    margin: 20px 0;
-    padding-left: 25px;
-    color: #CBD5E1;
-}
-
-.project-features li {
-    margin-bottom: 10px;
-}
-
-.project-card h3 {
-    margin-top: 20px;
-    line-height: 1.5;
-}
-
-.project-card p {
-    margin-top: 12px;
-}
-
-.skills-list span {
-    transition: 0.3s;
-}
-
-.skills-list span:hover {
-    background: #38C9E4;
-    color: #101D32;
-}
+                                                                                                                                                                                                          .image-decoration {
+                                                                                                                                                                                                            position: absolute;
+                                                                                                                                                                                                              width: 100%;
+                                                                                                                                                                                                                height: 100%;
+                                                                                                                                                                                                                  border: 2px solid rgba(56, 201, 228, 0.4);                                                                                                      
