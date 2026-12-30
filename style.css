@@ -1,190 +1,412 @@
-
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
 
 :root {
-  --background: #07111f;
+    --background: #07111f;
     --surface: #101f32;
-      --surface-light: #15263d;
-        --cyan: #38c9e4;
-          --white: #f5f8fc;
-            --muted: #a9b8ca;
-            }
+    --surface-light: #15263d;
+    --cyan: #38c9e4;
+    --white: #f5f8fc;
+    --muted: #a9b8ca;
+}
 
-            * {
-              margin: 0;
-                padding: 0;
-                  box-sizing: border-box;
-                    scroll-behavior: smooth;
-                    }
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
 
-                    body {
-                      font-family: 'Inter', Arial, sans-serif;
-                        background: var(--background);
-                          color: var(--white);
-                            line-height: 1.7;
-                            }
+body {
+    font-family: 'Inter', Arial, sans-serif;
+    background: var(--background);
+    color: var(--white);
+    line-height: 1.7;
+}
 
-                            a {
-                              text-decoration: none;
-                                color: inherit;
-                                }
+a {
+    text-decoration: none;
+    color: inherit;
+}
 
-                                .header {
-                                  width: 100%;
-                                    background: rgba(7, 17, 31, 0.95);
-                                      border-bottom: 1px solid rgba(56, 201, 228, 0.15);
-                                        position: sticky;
-                                          top: 0;
-                                            z-index: 100;
-                                            }
+.header {
+    width: 100%;
+    background: rgba(7, 17, 31, 0.95);
+    border-bottom: 1px solid rgba(56, 201, 228, 0.15);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
 
-                                            .navbar {
-                                              max-width: 1150px;
-                                                margin: auto;
-                                                  padding: 18px 30px;
-                                                    display: flex;
-                                                      align-items: center;
-                                                        justify-content: space-between;
-                                                        }
+.navbar {
+    max-width: 1150px;
+    margin: auto;
+    padding: 18px 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
 
-                                                        .logo {
-                                                          font-size: 30px;
-                                                            font-weight: 800;
-                                                              color: var(--white);
-                                                              }
+.logo {
+    font-size: 30px;
+    font-weight: 800;
+    color: var(--white);
+}
 
-                                                              .logo span {
-                                                                color: var(--cyan);
-                                                                }
+.logo span {
+    color: var(--cyan);
+}
 
-                                                                .nav-links {
-                                                                  display: flex;
-                                                                    align-items: center;
-                                                                      gap: 25px;
-                                                                        list-style: none;
-                                                                        }
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    list-style: none;
+}
 
-                                                                        .nav-links a {
-                                                                          color: var(--muted);
-                                                                            font-size: 13px;
-                                                                              font-weight: 600;
-                                                                                transition: 0.3s;
-                                                                                }
+.nav-links a {
+    color: var(--muted);
+    font-size: 13px;
+    font-weight: 600;
+    transition: 0.3s;
+}
 
-                                                                                .nav-links a:hover {
-                                                                                  color: var(--cyan);
-                                                                                  }
+.nav-links a:hover {
+    color: var(--cyan);
+}
 
-                                                                                  .hero {
-                                                                                    max-width: 1150px;
-                                                                                      min-height: 620px;
-                                                                                        margin: auto;
-                                                                                          padding: 90px 30px;
-                                                                                            display: flex;
-                                                                                              align-items: center;
-                                                                                                justify-content: space-between;
-                                                                                                  gap: 60px;
-                                                                                                    background:
-                                                                                                        radial-gradient(circle at 85% 40%, rgba(56, 201, 228, 0.13), transparent 35%);
-                                                                                                        }
+.hero {
+    max-width: 1150px;
+    min-height: 620px;
+    margin: auto;
+    padding: 90px 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+    background:
+        radial-gradient(circle at 85% 40%, rgba(56, 201, 228, 0.13), transparent 35%);
+}
 
-                                                                                                        .hero-content {
-                                                                                                          flex: 1;
-                                                                                                          }
+.hero-content {
+    flex: 1;
+}
 
-                                                                                                          .eyebrow,
-                                                                                                          .section-label {
-                                                                                                            color: var(--cyan);
-                                                                                                              font-size: 12px;
-                                                                                                                font-weight: 700;
-                                                                                                                  letter-spacing: 3px;
-                                                                                                                    margin-bottom: 15px;
-                                                                                                                    }
+.eyebrow,
+.section-label {
+    color: var(--cyan);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
 
-                                                                                                                    .hero h1 {
-                                                                                                                      font-size: clamp(35px, 5vw, 58px);
-                                                                                                                        line-height: 1.2;
-                                                                                                                          font-weight: 800;
-                                                                                                                            margin-bottom: 15px;
-                                                                                                                            }
+.hero h1 {
+    font-size: clamp(35px, 5vw, 58px);
+    line-height: 1.2;
+    font-weight: 800;
+    margin-bottom: 15px;
+}
 
-                                                                                                                            .hero h1 span {
-                                                                                                                              color: var(--cyan);
-                                                                                                                              }
+.hero h1 span {
+    color: var(--cyan);
+}
 
-                                                                                                                              .hero h2 {
-                                                                                                                                color: var(--muted);
-                                                                                                                                  font-size: 21px;
-                                                                                                                                    margin-bottom: 22px;
-                                                                                                                                    }
+.hero h2 {
+    color: var(--muted);
+    font-size: 21px;
+    margin-bottom: 22px;
+}
 
-                                                                                                                                    .hero-description {
-                                                                                                                                      max-width: 550px;
-                                                                                                                                        color: var(--muted);
-                                                                                                                                          font-size: 15px;
-                                                                                                                                          }
+.hero-description {
+    max-width: 550px;
+    color: var(--muted);
+    font-size: 15px;
+}
 
-                                                                                                                                          .hero-buttons {
-                                                                                                                                            display: flex;
-                                                                                                                                              flex-wrap: wrap;
-                                                                                                                                                gap: 15px;
-                                                                                                                                                  margin-top: 30px;
-                                                                                                                                                  }
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 30px;
+}
 
-                                                                                                                                                  .btn {
-                                                                                                                                                    display: inline-block;
-                                                                                                                                                      padding: 12px 23px;
-                                                                                                                                                        border-radius: 7px;
-                                                                                                                                                          font-size: 13px;
-                                                                                                                                                            font-weight: 700;
-                                                                                                                                                              transition: 0.3s;
-                                                                                                                                                              }
+.btn {
+    display: inline-block;
+    padding: 12px 23px;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: 700;
+    transition: 0.3s;
+}
 
-                                                                                                                                                              .primary-btn {
-                                                                                                                                                                background: var(--cyan);
-                                                                                                                                                                  color: #07111f;
-                                                                                                                                                                  }
+.primary-btn {
+    background: var(--cyan);
+    color: #07111f;
+}
 
-                                                                                                                                                                  .primary-btn:hover {
-                                                                                                                                                                    background: #80e5f5;
-                                                                                                                                                                      transform: translateY(-3px);
-                                                                                                                                                                      }
+.primary-btn:hover {
+    background: #80e5f5;
+    transform: translateY(-3px);
+}
 
-                                                                                                                                                                      .secondary-btn {
-                                                                                                                                                                        border: 1px solid var(--cyan);
-                                                                                                                                                                          color: var(--cyan);
-                                                                                                                                                                          }
+.secondary-btn {
+    border: 1px solid var(--cyan);
+    color: var(--cyan);
+}
 
-                                                                                                                                                                          .secondary-btn:hover {
-                                                                                                                                                                            background: rgba(56, 201, 228, 0.1);
-                                                                                                                                                                            }
+.secondary-btn:hover {
+    background: rgba(56, 201, 228, 0.1);
+}
 
-                                                                                                                                                                            .hero-image {
-                                                                                                                                                                              position: relative;
-                                                                                                                                                                                width: 310px;
-                                                                                                                                                                                  height: 370px;
-                                                                                                                                                                                    flex-shrink: 0;
-                                                                                                                                                                                    }
+.hero-image {
+    position: relative;
+    width: 310px;
+    height: 370px;
+    flex-shrink: 0;
+}
 
-                                                                                                                                                                                    .image-frame {
-                                                                                                                                                                                      position: relative;
-                                                                                                                                                                                        z-index: 2;
-                                                                                                                                                                                          width: 100%;
-                                                                                                                                                                                            height: 100%;
-                                                                                                                                                                                              border: 3px solid var(--cyan);
-                                                                                                                                                                                                border-radius: 18px;
-                                                                                                                                                                                                  overflow: hidden;
-                                                                                                                                                                                                    box-shadow: 0 0 35px rgba(56, 201, 228, 0.2);
-                                                                                                                                                                                                    }
+.image-frame {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    height: 100%;
+    border: 3px solid var(--cyan);
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 0 35px rgba(56, 201, 228, 0.2);
+}
 
-                                                                                                                                                                                                    .image-frame img {
-                                                                                                                                                                                                      width: 100%;
-                                                                                                                                                                                                        height: 100%;
-                                                                                                                                                                                                          object-fit: cover;
-                                                                                                                                                                                                          }
+.image-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
 
-                                                                                                                                                                                                          .image-decoration {
-                                                                                                                                                                                                            position: absolute;
-                                                                                                                                                                                                              width: 100%;
-                                                                                                                                                                                                                height: 100%;
-                                                                                                                                                                                                                  border: 2px solid rgba(56, 201, 228, 0.4);                                                                                                      
+.image-decoration {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border: 2px solid rgba(56, 201, 228, 0.4);
+    border-radius: 18px;
+    top: 18px;
+    left: 18px;
+}
+
+.section {
+    max-width: 1050px;
+    margin: auto;
+    padding: 85px 30px;
+}
+
+.section-title {
+    font-size: 34px;
+    margin-bottom: 30px;
+}
+
+.about-content {
+    background: var(--surface);
+    padding: 30px;
+    border-left: 3px solid var(--cyan);
+    border-radius: 10px;
+    color: var(--muted);
+}
+
+.about-content p+p {
+    margin-top: 15px;
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.skill-card {
+    background: var(--surface);
+    border: 1px solid rgba(56, 201, 228, 0.15);
+    padding: 20px 12px;
+    border-radius: 9px;
+    text-align: center;
+    font-size: 13px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.skill-card:hover {
+    border-color: var(--cyan);
+    transform: translateY(-5px);
+    color: var(--cyan);
+}
+
+.project-card,
+.education-card {
+    background: linear-gradient(145deg, var(--surface), var(--surface-light));
+    padding: 35px;
+    border: 1px solid rgba(56, 201, 228, 0.15);
+    border-radius: 14px;
+    transition: 0.3s;
+}
+
+.project-card:hover,
+.education-card:hover {
+    border-color: var(--cyan);
+    transform: translateY(-4px);
+}
+
+.project-number {
+    color: var(--cyan);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+}
+
+.project-card h3 {
+    font-size: 23px;
+    margin-bottom: 18px;
+}
+
+.project-card p,
+.project-list,
+.education-card p {
+    color: var(--muted);
+}
+
+.project-card h4 {
+    color: var(--cyan);
+    margin: 24px 0 10px;
+}
+
+.project-list {
+    padding-left: 22px;
+}
+
+.project-list li {
+    margin-bottom: 8px;
+}
+
+.tech-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.tech-tags span {
+    background: rgba(56, 201, 228, 0.1);
+    border: 1px solid rgba(56, 201, 228, 0.25);
+    color: var(--cyan);
+    padding: 7px 13px;
+    border-radius: 5px;
+    font-size: 12px;
+}
+
+.education-card h3 {
+    font-size: 23px;
+    margin-bottom: 5px;
+}
+
+.education-card h4 {
+    margin: 18px 0 10px;
+}
+
+.cgpa {
+    color: var(--cyan) !important;
+    font-weight: 700;
+    margin-top: 12px;
+}
+
+.contact-section {
+    text-align: center;
+}
+
+.contact-section>p:not(.section-label) {
+    color: var(--muted);
+}
+
+.contact-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.contact-links a {
+    padding: 12px 25px;
+    border: 1px solid var(--cyan);
+    color: var(--cyan);
+    border-radius: 7px;
+    font-weight: 600;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.contact-links a:hover {
+    background: var(--cyan);
+    color: var(--background);
+}
+
+footer {
+    text-align: center;
+    padding: 30px 15px;
+    background: #050c16;
+    color: var(--muted);
+    font-size: 12px;
+    border-top: 1px solid rgba(56, 201, 228, 0.15);
+}
+
+@media (max-width: 800px) {
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px 18px;
+    }
+
+    .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding-top: 55px;
+        gap: 45px;
+    }
+
+    .hero-description {
+        margin: auto;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .hero-image {
+        width: 240px;
+        height: 290px;
+    }
+
+    .skills-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 450px) {
+    .section {
+        padding: 60px 20px;
+    }
+
+    .section-title {
+        font-size: 28px;
+    }
+
+    .project-card,
+    .education-card {
+        padding: 22px;
+    }
+
+    .hero h2 {
+        font-size: 18px;
+    }
+}
